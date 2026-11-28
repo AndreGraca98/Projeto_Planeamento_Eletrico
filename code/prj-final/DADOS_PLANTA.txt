@@ -1,0 +1,66 @@
+ESTUDO INICIAL DA PLANTA
+========================
+
+Edifício:
+- Cave.
+- Rés-do-chão.
+- Pisos 1 e 2.
+- Piso 3.
+
+CAVE
+----
+- Lugares de estacionamento: 1 a 14.
+- Texto visual confirmado: "PLANTA CAVE".
+
+RÉS-DO-CHÃO
+-----------
+- Fração A.
+- Fração B.
+- Loja.
+- Loja.
+- Arrumo/arrecadação.
+- Instalações sanitárias visíveis.
+- Texto visual confirmado: "PLANTA R/CHÃO".
+
+PISOS 1 E 2
+-----------
+- C/T1 no 1.º piso e I/T1 no 2.º piso.
+- D/T1 no 1.º piso e J/T2 no 2.º piso.
+- E/T2 no 1.º piso e H/T1 no 2.º piso.
+- F/T2 no 1.º piso e K/T2 no 2.º piso.
+- G/T2 no 1.º piso e L/T2 no 2.º piso.
+
+Nota: a informação sobre pisos foi extraída da relação textual da planta convertida.
+A correlação exata de letras e pisos deve ser confirmada diretamente no DWG.
+
+PISO 3
+------
+- Fração M - T1.
+- Fração N - T2.
+- Fração O - T2.
+- Fração P - T1.
+
+AMBIENTES FREQUENTES
+--------------------
+- Quarto.
+- Cozinha.
+- Sala comum.
+- Instalação sanitária.
+- Varanda.
+
+CARACTERÍSTICAS QUE AINDA TÊM DE SER MEDIDAS/CONFIRMADAS
+---------------------------------------------------------
+- Área útil por fração.
+- Comprimentos de circuitos.
+- Altura dos pisos.
+- Cotas.
+- Escala real.
+- Número exato de pontos por fração.
+- Potências de equipamentos.
+- Traçado da entrada.
+- Localização do quadro geral.
+- Localização dos quadros parciais.
+- Localização dos contadores.
+- Percurso das colunas.
+- Localização das canalizações técnicas.
+- Existência de gerador ou sistema de segurança.

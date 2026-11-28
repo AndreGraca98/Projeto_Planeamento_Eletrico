@@ -1,0 +1,82 @@
+CHECKLIST DO PROJETO FINAL
+==========================
+
+DOCUMENTOS INICIAIS
+[ ] Capa
+[ ] Nome do curso
+[ ] Data de início do curso
+[ ] Nome do autor
+[ ] Mês e ano de entrega
+[ ] Contrato ou declaração do seguro
+[ ] Declaração de segurança
+[ ] Ficha de identificação do projeto
+[ ] Termo de responsabilidade pelo projeto
+[ ] Ficha eletrotécnica
+[ ] Planta topográfica
+[ ] Caracterização sumária da instalação BT
+
+MEMÓRIA DESCRITIVA
+[ ] Introdução e objetivo
+[ ] Caracterização do imóvel
+[ ] Enquadramento legal e normativo
+[ ] Alimentação e entrada
+[ ] Instalações coletivas
+[ ] Instalações individuais
+[ ] Classificação dos locais
+[ ] Quadros elétricos
+[ ] Tomadas e equipamentos
+[ ] Iluminação normal
+[ ] Iluminação de segurança
+[ ] Proteção de pessoas
+[ ] Elétrodo de terra
+[ ] Ligações equipotenciais
+[ ] Canalizações e circuitos
+[ ] Verificação e manutenção
+
+CÁLCULOS
+[ ] Folha de cálculo digital editável
+[ ] Potências instaladas
+[ ] Potências previstas
+[ ] Fatores de simultaneidade
+[ ] Correntes de cálculo
+[ ] Equilíbrio de fases
+[ ] Secções dos condutores
+[ ] Métodos de instalação
+[ ] Fatores de correção
+[ ] Correntes admissíveis
+[ ] Proteções
+[ ] Proteção diferencial
+[ ] Continuidade dos condutores de proteção
+[ ] Quedas de tensão
+[ ] Dimensionamento da entrada
+[ ] Dimensionamento das colunas
+[ ] Dimensionamento dos quadros
+[ ] Dimensionamento dos circuitos individuais
+
+PEÇAS DESENHADAS
+[ ] Planta da cave
+[ ] Planta do rés-do-chão
+[ ] Planta dos pisos 1 e 2
+[ ] Planta do piso 3
+[ ] Entrada
+[ ] Coluna montante
+[ ] Traçado dos quadros
+[ ] Classificação dos locais
+[ ] Tomadas
+[ ] Equipamentos
+[ ] Iluminação normal
+[ ] Iluminação de segurança
+[ ] Esquema unifilar da entrada
+[ ] Esquemas unifilares dos quadros
+[ ] Pormenores de execução
+
+REVISÃO
+[ ] Paginação sequencial
+[ ] Capa completa
+[ ] Legendas explicadas
+[ ] Cálculos coerentes com desenhos
+[ ] Fontes e normas identificadas
+[ ] Folha de cálculo testada
+[ ] Todos os ficheiros incluídos na entrega
+[ ] PDF final gerado
+[ ] Ficheiro editável fornecido

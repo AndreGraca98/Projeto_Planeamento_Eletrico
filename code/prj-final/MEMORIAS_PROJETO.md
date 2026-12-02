@@ -13,7 +13,7 @@ Este ficheiro resume decisões, cálculos e pontos pendentes das conversas de tr
 ## Edifício e planta
 
 - O projeto tem cave, rés-do-chão, piso 1, piso 2 e piso 3.
-- A cave tem inicialmente 17 lugares de estacionamento identificados no estudo atualizado.
+- A cave tem 14 lugares de estacionamento identificados no estudo atualizado.
 - No rés-do-chão existem frações A e B, lojas, arrumos e instalações sanitárias.
 - Os pisos 1 e 2 têm frações T1 e T2 identificadas pelas letras da planta.
 - O piso 3 contém as frações M T1, N T2, O T2 e P T1.
@@ -61,28 +61,53 @@ Este ficheiro resume decisões, cálculos e pontos pendentes das conversas de tr
 N = 0,8 + (0,2 × n)
 ```
 
-- Com 17 lugares:
+- Com 14 lugares:
 
 ```text
-N = 0,8 + (0,2 × 17) = 4,2
-N final = 5 lugares
+N = 0,8 + (0,2 × 14) = 3,6
+N final = 4 lugares
 ```
 
-- Zona dedicada ou boxes excluídos da alimentação multifamiliar:
+- Zona dedicada ou lugares excluídos da alimentação multifamiliar:
 
 ```text
 N = 0,9 + (0,1 × n)
 ```
 
-- Com 17 lugares:
+- Com 14 lugares:
 
 ```text
-N = 0,9 + (0,1 × 17) = 2,6
+N = 0,9 + (0,1 × 14) = 2,3
 N final = 3 lugares
 ```
 
-- Devem ser distinguidos equipamentos efetivamente equipados, infraestrutura preparada e lugares exclusivos das frações.
+- A solução adotada tem três lugares marcados no pavimento, sem boxes, wallboxes,
+  postes ou equipamento VE fixo.
+- Cada um desses lugares dispõe apenas de uma tomada normal de 230 V para
+  ligação através do cabo/módulo portátil do veículo.
+- Cada tomada é estimada em 3,68 kVA (16 A a 230 V), totalizando 11,04 kVA. Esta
+  é uma hipótese de dimensionamento e não representa um carregador instalado.
+- Devem ser distinguidos lugares com tomada, infraestrutura preparada, postos
+  fixos e lugares exclusivos das frações.
+- As tomadas destinadas a este uso não podem ser tratadas como tomadas gerais da
+  cave: devem ter circuitos dedicados e proteções confirmadas pela Secção 722 da
+  RTIEBT.
 - Para novos edifícios, confirmar a aplicação atual da DL 39/2010, Portaria 220/2016 e Guia Técnico VE.
+
+## Potências adotadas para as lojas
+
+- Loja A, maior e com arrumos: 20,7 kVA.
+- Loja B, menor: 13,8 kVA.
+- Potência comercial total: 34,5 kVA.
+- A Loja A recebe o maior escalão para dar maior flexibilidade à área comercial e
+  aos arrumos; estes últimos não acrescentam potência automaticamente.
+- Com os restantes valores preliminares, a potência total instalada é 160,19 kVA,
+  a potência simultânea estimada é 117,686 kVA e a corrente trifásica a 400 V é
+  aproximadamente 169,9 A.
+- A proteção geral preliminar passa para 200 A, sempre dependente da validação de
+  Icc, Pdc, seletividade e condições do operador da rede.
+- As potências comerciais devem ser revistas se forem conhecidas a atividade, as
+  máquinas, o AVAC, a iluminação ou outro equipamento especial.
 
 ## Fonte normativa principal
 
